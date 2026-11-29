@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'sitemap.xml'
       - '*.js'
       - 'assets/**'
       - 'guides/**'
@@ -24,7 +25,7 @@ jobs:
       - name: Prepare public website files
         run: |
           mkdir public-site
-          cp index.html app.js release-sync.js release-data.json public-site/
+          cp index.html sitemap.xml app.js release-sync.js release-data.json public-site/
           cp -R assets guides public-site/
       - name: Deploy using verified SSH
         env:

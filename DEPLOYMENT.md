@@ -16,7 +16,7 @@ If the live snapshot is unavailable, the bundled `release-data.json` is used. If
 
 ## First upload
 
-In the Manager, confirm the dedicated site directory for **tagmyaudio.net** and HTTPS. Upload only `index.html`, `app.js`, `release-sync.js`, `release-data.json`, `assets/` and `guides/` to that directory. Do not upload the containing repository directory itself. Preserve LUFScale's directory. Check whether a default index.php takes precedence over index.html and remove only the default placeholder if necessary.
+In the Manager, confirm the dedicated site directory for **tagmyaudio.net** and HTTPS. Upload only `index.html`, `sitemap.xml`, `app.js`, `release-sync.js`, `release-data.json`, `assets/` and `guides/` to that directory. Do not upload the containing repository directory itself. Preserve LUFScale's directory. Check whether a default index.php takes precedence over index.html and remove only the default placeholder if necessary.
 
 ## Automatic website deployment
 
@@ -38,3 +38,11 @@ Create repository secrets (never put them in source files or chat):
 Run the deployment manually once and verify the domain, HTTPS, language selection, guides and all download links. Thereafter pushes to `main` that change public site content deploy automatically. Release snapshot changes are read directly from GitHub and do not trigger deployment.
 
 No hosting credentials are currently configured by this source change. Creating the Infomaniak site alone does not activate deployment.
+
+## Search Console and sitemap
+
+The domain property `tagmyaudio.net` was verified in Google Search Console on 2026-11-29. URL Inspection reported the homepage as indexed. Keep the verification TXT record in DNS.
+
+`sitemap.xml` lists the HTTPS homepage and the 24 public PDF guides linked from `index.html`. It deliberately omits fragment-only guide-reader URLs, executable downloads hosted on GitHub, and unverified modification dates. When guide filenames change, update the sitemap to match the published files.
+
+Upload `sitemap.xml` beside `index.html` in the dedicated TagMyAudio site directory, or use the configured deployment workflow. Verify that `https://tagmyaudio.net/sitemap.xml` returns the XML file before submitting that full URL in Search Console's Sitemaps report. A repository commit alone does not confirm that the file is live on Infomaniak.
