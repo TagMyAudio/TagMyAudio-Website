@@ -32,7 +32,7 @@
     "winkit": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Build-Win.zip",
       "sha256": "f448950cfdb41ed21fcc3262d00a62ae166c7d48b5839a650719b6891c52b8e2",
-      "downloads": 40
+      "downloads": 41
     },
     "sources": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Sources.zip",
@@ -40,5 +40,5 @@
       "downloads": 2
     }
   },
-  "updated_at": "2026-12-06T16:58:00+00:00"
+  "updated_at": "2026-12-06T23:07:19+00:00"
 }
