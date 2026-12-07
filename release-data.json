@@ -7,12 +7,12 @@
     "macarm": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-macOS-arm64-community.zip",
       "sha256": "d389f483476b360a811e3d050fcf24bc83608aca36ce21bfdfd19e0662e3de82",
-      "downloads": 29
+      "downloads": 30
     },
     "macintel": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-macOS-x86_64-community.zip",
       "sha256": "b0006c7db6b9fa2326d9ab58b36c7f2f9c960c884e52b6df7b1d23dee508965d",
-      "downloads": 25
+      "downloads": 26
     },
     "setup": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Windows-x64-Setup.exe",
@@ -22,7 +22,7 @@
     "portable": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Windows-x64-Portable.exe",
       "sha256": "dadded95c927978689ecef136e5e79eaadd7ded04efcc3fdd1ba2866930a6dfd",
-      "downloads": 47
+      "downloads": 48
     },
     "mackit": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Build-macOS.zip",
@@ -37,8 +37,8 @@
     "sources": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Sources.zip",
       "sha256": "f4c4550da911e7a4f119006a012b6369e8d1b23ba5b9caadd22f792546413e0f",
-      "downloads": 2
+      "downloads": 3
     }
   },
-  "updated_at": "2026-12-06T23:07:19+00:00"
+  "updated_at": "2026-12-07T04:13:31+00:00"
 }
