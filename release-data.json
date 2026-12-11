@@ -12,7 +12,7 @@
     "macintel": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-macOS-x86_64-community.zip",
       "sha256": "b0006c7db6b9fa2326d9ab58b36c7f2f9c960c884e52b6df7b1d23dee508965d",
-      "downloads": 28
+      "downloads": 29
     },
     "setup": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Windows-x64-Setup.exe",
@@ -40,5 +40,5 @@
       "downloads": 3
     }
   },
-  "updated_at": "2026-12-10T20:04:24+00:00"
+  "updated_at": "2026-12-11T10:08:57+00:00"
 }
