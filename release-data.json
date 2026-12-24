@@ -27,7 +27,7 @@
     "mackit": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Build-macOS.zip",
       "sha256": "eb28a004b1b25d3ce498ef9bfaf62f841936833ca868fc133e8ee25e5c684c98",
-      "downloads": 27
+      "downloads": 28
     },
     "winkit": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Build-Win.zip",
@@ -40,5 +40,5 @@
       "downloads": 3
     }
   },
-  "updated_at": "2026-12-23T17:35:02+00:00"
+  "updated_at": "2026-12-24T21:30:24+00:00"
 }
