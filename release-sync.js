@@ -41,7 +41,7 @@
       item.querySelector('.sha').textContent = current.assets[key].sha256;
     });
     document.querySelectorAll('.download-card').forEach((card, i) => {
-      const pair = i === 0 ? ['macarm', 'macintel', 'mackit'] : ['setup', 'portable', 'winkit'];
+      const pair = i === 0 ? ['macarm', 'macintel', 'mackit', 'sources'] : ['setup', 'portable', 'winkit', 'sources'];
       const count = pair.reduce((sum, k) => sum + current.assets[k].downloads, 0);
       const number = card.querySelector('.download-count span');
       number.removeAttribute('aria-hidden');
