@@ -22,7 +22,7 @@
     "portable": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Windows-x64-Portable.exe",
       "sha256": "dadded95c927978689ecef136e5e79eaadd7ded04efcc3fdd1ba2866930a6dfd",
-      "downloads": 61
+      "downloads": 62
     },
     "mackit": {
       "url": "https://github.com/TagMyAudio/TagMyAudio/releases/download/v1.8.6/TagMyAudio-1.8.6-Build-macOS.zip",
@@ -40,5 +40,5 @@
       "downloads": 3
     }
   },
-  "updated_at": "2026-12-26T00:45:02+00:00"
+  "updated_at": "2026-12-26T06:46:04+00:00"
 }
